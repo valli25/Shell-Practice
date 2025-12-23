@@ -1,0 +1,1 @@
+aws ec2 describe-instances --query "Reservations[*].instances[*].Instanceis" -- output text
